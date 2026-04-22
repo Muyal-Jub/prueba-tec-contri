@@ -1,0 +1,9 @@
+
+
+def main(*args,**kwargs):
+    for i in range(10):
+        print("HOLA")
+
+
+if __name__ == "__main__":
+    main()
